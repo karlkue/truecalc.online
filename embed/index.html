@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js / GTM-P4G2BSQW) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4G2BSQW"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#18181b">
+    <meta name="description" content="Generate a lightweight, responsive iframe embed of TrueCalc RPN Scientific, HP-12C TVM, 64-Bit Hex, or RF dBm calculators for your blog, docs, or course.">
+    <meta property="og:site_name" content="TrueCalc">
+    <meta property="og:title" content="Embed Free RPN Calculator Widget — TrueCalc">
+    <meta property="og:description" content="Generate a lightweight, responsive iframe embed of TrueCalc RPN Scientific, HP-12C TVM, 64-Bit Hex, or RF dBm calculators for your blog, docs, or course.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://truecalc.online/embed/">
+    <meta property="og:image" content="https://truecalc.online/assets/og-banner.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Embed Free RPN Calculator Widget — TrueCalc">
+    <meta name="twitter:description" content="Generate a lightweight, responsive iframe embed of TrueCalc RPN Scientific, HP-12C TVM, 64-Bit Hex, or RF dBm calculators for your blog, docs, or course.">
+    <meta name="twitter:image" content="https://truecalc.online/assets/og-banner.png">
+    <link rel="canonical" href="https://truecalc.online/embed/">
+    <title>Embed Free RPN Calculator Widget — TrueCalc</title>
+    <link rel="manifest" href="../manifest.json">
+    <link rel="stylesheet" href="../styles.css?v=20">
+    <link rel="icon" type="image/svg+xml" href="../icon.svg">
+    <link rel="alternate icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Embed TrueCalc RPN Calculator Widget",
+      "url": "https://truecalc.online/embed/",
+      "description": "Free interactive RPN calculator iframe embed generator for engineering blogs, finance guides, documentation, and courses."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TrueCalc",
+          "item": "https://truecalc.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Embed Widget",
+          "item": "https://truecalc.online/embed/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="seo-page-body">
+    <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+        <a href="../">TrueCalc</a>
+        <span>/</span>
+        <span>Embed Widget</span>
+    </nav>
+
+    <main class="seo-content-shell" style="margin-top:12px;">
+        <section class="seo-card">
+            <h1>Embed a Free RPN Calculator on Your Site</h1>
+            <p>Add an interactive Reverse Polish Notation calculator directly to your engineering blog, university course, datasheet guide, or financial tutorial. No API keys, no signup, and zero server setup.</p>
+
+            <div class="embed-config-grid">
+                <div class="embed-field">
+                    <label for="embedPresetSelect">Calculator Preset</label>
+                    <select id="embedPresetSelect" class="ui-input">
+                        <option value="/">Core Scientific RPN</option>
+                        <option value="/calculators/hp-12c-online/">HP-12C Financial TVM</option>
+                        <option value="/calculators/64-bit-hex-bitwise-calculator/">64-Bit Hex &amp; Bitwise</option>
+                        <option value="/calculators/dbm-to-watts-converter/">RF Power dBm ↔ Watts</option>
+                        <option value="/calculators/celsius-fahrenheit-kelvin-rpn/">Unit Converter (°C / °F / K)</option>
+                    </select>
+                </div>
+                <div class="embed-field">
+                    <label for="embedLayoutSelect">Layout Size</label>
+                    <select id="embedLayoutSelect" class="ui-input">
+                        <option value="desktop">Desktop Instrument (760 × 620)</option>
+                        <option value="compact">Compact Mobile Hardware (400 × 680)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="embed-field" style="margin-top:8px;">
+                <label for="embedCodeBox">Copy-Paste HTML Snippet</label>
+                <textarea id="embedCodeBox" class="embed-code-box" readonly></textarea>
+            </div>
+            <div class="seo-cta-row">
+                <button type="button" id="copyEmbedCodeBtn" class="ui-btn ui-btn-accent">Copy Embed Code</button>
+                <a href="../calculators/" class="ui-btn">Browse All 36 Calculators</a>
+                <span id="embedCopyStatus" style="font-size:12px; color:#34d399; align-self:center;" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="embed-preview-shell">
+                <strong style="font-size:12px; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.05em;">Live Preview</strong>
+                <iframe id="embedLiveFrame" class="embed-preview-frame" title="TrueCalc RPN Calculator Live Embed Preview" src="../?embed=1" loading="lazy"></iframe>
+            </div>
+        </section>
+
+        <footer class="seo-legal-footer web-only-promo" aria-label="Legal and Support">
+            <span>© 2026 <strong>TrueCalc</strong> (<a href="../">truecalc.online</a>) · Support: <a href="mailto:support@truecalc.online">support@truecalc.online</a></span>
+            <nav class="seo-legal-nav" aria-label="Legal links">
+                <a href="../calculators/">36 Calculators</a>
+                <a href="../embed/">Embed Widget</a>
+                <a href="../press/">Press Kit</a>
+                <a href="../terms/">Terms of Service</a>
+                <a href="../privacy/">Privacy Policy</a>
+                <a href="../refunds/">Refund Policy</a>
+            </nav>
+        </footer>
+    </main>
+
+    <script>
+        (function () {
+            try {
+                var savedTheme = localStorage.getItem('rpn_theme');
+                if (savedTheme === 'light' || savedTheme === 'dark' || savedTheme === 'classic') {
+                    document.documentElement.setAttribute('data-theme', savedTheme);
+                }
+            } catch (e) {}
+
+            var SITE = 'https://truecalc.online';
+            var presetEl = document.getElementById('embedPresetSelect');
+            var layoutEl = document.getElementById('embedLayoutSelect');
+            var codeEl = document.getElementById('embedCodeBox');
+            var frameEl = document.getElementById('embedLiveFrame');
+            var copyBtn = document.getElementById('copyEmbedCodeBtn');
+            var statusEl = document.getElementById('embedCopyStatus');
+
+            function buildSnippet() {
+                var route = presetEl.value || '/';
+                var label = presetEl.options[presetEl.selectedIndex].text;
+                var compact = layoutEl.value === 'compact';
+                var width = compact ? 400 : 760;
+                var height = compact ? 680 : 620;
+                var embedUrl = SITE + route + '?embed=1';
+                var attrUrl = SITE + route + '?utm_source=embed_widget&utm_medium=referral';
+                var snippet = '<iframe src="' + embedUrl + '" width="100%" height="' + height + '" style="max-width:' + width + 'px;border:1px solid #27272a;border-radius:10px;" title="TrueCalc ' + label + '" loading="lazy"></iframe>\n' +
+                    '<p style="font-size:12px;font-family:sans-serif;margin:6px 0 0;">Powered by <a href="' + attrUrl + '" target="_blank" rel="noopener">TrueCalc RPN Calculator</a></p>';
+                codeEl.value = snippet;
+                frameEl.style.maxWidth = width + 'px';
+                frameEl.style.height = height + 'px';
+                frameEl.src = '..' + route + '?embed=1';
+            }
+
+            presetEl.addEventListener('change', buildSnippet);
+            layoutEl.addEventListener('change', buildSnippet);
+            copyBtn.addEventListener('click', function () {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(codeEl.value).then(function () {
+                        statusEl.textContent = 'Copied snippet ✓';
+                    }).catch(function () {
+                        codeEl.select();
+                        document.execCommand('copy');
+                        statusEl.textContent = 'Copied snippet ✓';
+                    });
+                } else {
+                    codeEl.select();
+                    document.execCommand('copy');
+                    statusEl.textContent = 'Copied snippet ✓';
+                }
+            });
+            buildSnippet();
+        })();
+    </script>
+    <script src="../billing.js?v=20"></script>
+</body>
+</html>

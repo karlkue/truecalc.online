@@ -1,0 +1,75 @@
+{
+  "name": "RPN Scientific Calculator Pro",
+  "short_name": "RPN Calc",
+  "description": "Precision Reverse Polish Notation (RPN) scientific & engineering calculator with multi-level undo, interactive stack registers, and multi-base arithmetic.",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#18181b",
+  "orientation": "any",
+  "categories": ["utilities", "productivity", "education", "finance"],
+  "shortcuts": [
+    {
+      "name": "HP-12C Financial TVM",
+      "short_name": "TVM 12C",
+      "description": "Open the interactive HP-12C Time Value of Money solver",
+      "url": "./calculators/hp-12c-online/"
+    },
+    {
+      "name": "64-Bit Hex Calculator",
+      "short_name": "64-Bit Hex",
+      "description": "Open exact 64-bit BigInt hex and bitwise register inspector",
+      "url": "./calculators/64-bit-hex-bitwise-calculator/"
+    },
+    {
+      "name": "All 36 Calculators",
+      "short_name": "36 Tools",
+      "description": "Browse Finance, Engineering/RF, and 64-Bit Dev calculators",
+      "url": "./calculators/"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/pwa-desktop.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "TrueCalc Desktop RPN Stack & Scientific Instrument"
+    },
+    {
+      "src": "assets/pwa-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "TrueCalc Mobile Hardware SHIFT Keypad & 4-Register LCD"
+    }
+  ],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

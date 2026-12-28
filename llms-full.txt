@@ -1,0 +1,889 @@
+# TrueCalc
+
+> Precision Reverse Polish Notation (RPN) scientific, HP-12C financial TVM, engineering unit converter, and exact 64-bit BigInt programmer calculator. Runs locally in the browser and installs offline as a PWA.
+
+## Core Resources
+- [Main RPN Calculator](https://truecalc.online/): Interactive desktop & mobile RPN instrument with Unlimited / classic XYZT stack modes, 50-step Undo/Redo, R0-R9 registers, shareable #s= links, and PNG calculation cards.
+- [All 36 Interactive Calculators](https://truecalc.online/calculators/): Categorized hub across Finance, Engineering/RF, and 64-Bit Dev/CS.
+- [Embed Free Calculator Widget](https://truecalc.online/embed/): Responsive iframe generator for blogs, courses, and documentation.
+- [Press & Launch Media Kit](https://truecalc.online/press/): Official copy, 1200x630 banner, desktop/mobile screenshots, and square icons.
+
+## Pricing & Policies
+- Free Core Edition ($0.00): Ad-supported web edition with core scientific RPN, 50-step Undo, tape sharing, and 5 free trial uses each of Unit Converter, TVM Solver, and 64-Bit Inspector.
+- TrueCalc Pro Lifetime Unlock ($1.99 Launch Special - $3.99 Standard USD, one-time): 100% ad-free + unlimited Pro solvers on up to 5 personal browsers/devices. Backed by a 14-day refund policy.
+- [Terms of Service](https://truecalc.online/terms/) | [Privacy Policy](https://truecalc.online/privacy/) | [Refund Policy](https://truecalc.online/refunds/) | Contact: support@truecalc.online
+
+## Calculator Directory
+
+### Finance & Real Estate
+- [HP 12C Online](https://truecalc.online/calculators/hp-12c-online/): Free browser-based HP-12C style RPN financial calculator with TVM solver (N, I/YR, PV, PMT, FV), persistent X/Y/Z/T stack, undo tape, and mobile keypad.
+- [Mortgage TVM](https://truecalc.online/calculators/mortgage-payment-tvm-rpn/): Calculate exact monthly mortgage payments (P&I), total interest paid, and refinance savings using HP-12C RPN time-value-of-money math.
+- [IRR & NPV](https://truecalc.online/calculators/irr-npv-cashflow-calculator/): Discount uneven cash flows to Net Present Value (NPV) on the RPN stack and preview our upcoming CF0/CFj/Nj IRR cash-flow register pack.
+- [Loan Amortization](https://truecalc.online/calculators/loan-amortization-rpn/): Calculate remaining loan balance, monthly interest vs principal split, and payoff acceleration with extra payments using RPN TVM math.
+- [Compound Interest](https://truecalc.online/calculators/compound-interest-future-value/): Compute compound interest, annual vs monthly compounding, and Rule of 72 doubling times quickly using an RPN scientific and TVM calculator.
+- [Cap Rate & DSCR](https://truecalc.online/calculators/cap-rate-dscr-real-estate/): Analyze rental and commercial real estate deals on the RPN stack: Cap Rate, Net Operating Income (NOI), DSCR, and Cash-on-Cash return.
+- [Bond YTM](https://truecalc.online/calculators/bond-yield-to-maturity-ytm/): Solve bond price, coupon yield, and Yield to Maturity (YTM) for semi-annual corporate and Treasury bonds using the HP-12C TVM solver.
+- [Retirement FV](https://truecalc.online/calculators/retirement-savings-annuity-fv/): Project 401(k), IRA, and retirement nest egg growth using HP-12C TVM math. Solve required monthly contributions or years to financial independence.
+- [APR to APY](https://truecalc.online/calculators/apr-effective-interest-rate/): Convert nominal APR into Effective Annual Rate (APY / EAR) for monthly, daily, or continuous compounding using exact RPN stack math.
+- [Car Loan TVM](https://truecalc.online/calculators/car-loan-monthly-payment-tvm/): Calculate monthly car payments, total financing interest, and 48/60/72-month trade-offs on the spot with our HP-12C TVM RPN calculator.
+- [Present Value](https://truecalc.online/calculators/present-value-discount-rate/): Discount future lump sums and annuity streams back to Present Value (PV) with step-by-step HP-12C RPN keystrokes.
+- [Inflation Power](https://truecalc.online/calculators/inflation-purchasing-power-rpn/): Measure how annual inflation erodes future purchasing power or calculate equivalent past/future salaries on the RPN stack.
+
+### Engineering & RF
+- [dBm to Watts](https://truecalc.online/calculators/dbm-to-watts-converter/): Convert RF power from dBm to milliwatts (mW) and watts (W) accurately with built-in unit converter, RPN stack, and standard RF lookup table.
+- [Watts to dBm](https://truecalc.online/calculators/watts-to-dbm-rf-power/): Convert linear RF power from Watts (W) or milliwatts (mW) to logarithmic dBm using exact log10 RPN arithmetic and built-in unit conversions.
+- [Parallel Resistors](https://truecalc.online/calculators/parallel-resistor-impedance/): Compute parallel resistance Req = 1/(1/R1 + 1/R2 + ...) effortlessly using RPN reciprocal (1/x) stack keys with zero parentheses.
+- [Polar ↔ Rect](https://truecalc.online/calculators/ac-phasor-polar-rectangular/): Convert AC impedance phasors between rectangular (x, y) and polar (magnitude r, angle θ) forms instantaneously on the RPN stack.
+- [PSI to Bar / kPa](https://truecalc.online/calculators/psi-to-bar-kpa-pressure/): Convert pressure units accurately between PSI, bar, kilopascals (kPa), atmospheres (atm), and mmHg with an interactive engineering RPN calculator.
+- [PCB mil to mm](https://truecalc.online/calculators/pcb-mil-to-mm-converter/): Convert PCB trace widths, clearances, and drill sizes from mils (thou) to millimeters (mm) with exact 25.4 µm precision.
+- [RPM to rad/s](https://truecalc.online/calculators/rpm-to-rad-per-sec/): Convert motor speed from RPM to radians per second (rad/s) and compute mechanical power P = τ·ω instantly on the RPN stack.
+- [°C / °F / K](https://truecalc.online/calculators/celsius-fahrenheit-kelvin-rpn/): Convert temperatures cleanly between Celsius (°C), Fahrenheit (°F), and Kelvin (K) with exact fractional math and built-in unit conversions.
+- [Joules to eV](https://truecalc.online/calculators/joules-to-electron-volts/): Convert quantum and semiconductor energy between Joules (J) and electron-volts (eV) using exact CODATA elementary charge constants.
+- [N·m to ft-lbs](https://truecalc.online/calculators/torque-newton-meters-ft-lbs/): Convert mechanical torque between Newton-meters (N·m), foot-pounds (ft-lbs), and inch-pounds (in-lbs) using exact engineering factors.
+- [hp to kW](https://truecalc.online/calculators/horsepower-to-kilowatts/): Convert mechanical horsepower (hp) to kilowatts (kW) and Watts accurately for motors, EVs, generators, and HVAC sizing.
+- [CODATA Constants](https://truecalc.online/calculators/scientific-constants-codata-rpn/): Insert exact 2019 SI / CODATA physical constants—speed of light c, Planck h, Boltzmann k, Avogadro, electron mass—straight onto the RPN stack.
+
+### 64-Bit Programmer, CS & Math
+- [64-Bit Hex](https://truecalc.online/calculators/64-bit-hex-bitwise-calculator/): Exact 64-bit HEX, BIN, OCT, and DEC programmer calculator powered by BigInt—zero IEEE-754 53-bit truncation. Toggle individual bits 0–63.
+- [2's Complement](https://truecalc.online/calculators/twos-complement-binary-converter/): Convert between signed decimal and two's complement HEX/BIN across 8-, 16-, 32-, and 64-bit registers with interactive bit toggling.
+- [IEEE 754 Float](https://truecalc.online/calculators/ieee-754-float-to-hex/): Inspect 32-bit single and 64-bit double IEEE-754 hex patterns, exponents, and mantissa bitfields alongside an exact 64-bit RPN bit inspector.
+- [Bitmask & Shift](https://truecalc.online/calculators/bitmask-shift-register-inspector/): Design STM32/ESP32/ARM register bitmasks visually by clicking bits 0–63, shifting left/right (SHL/SHR), and reading exact HEX/OCT/BIN/DEC.
+- [Hex to Decimal](https://truecalc.online/calculators/hex-to-decimal-64-bit/): Convert hexadecimal strings up to 16 hex digits (64 bits) to exact decimal integers with zero floating-point rounding errors.
+- [Bin ↔ Hex ↔ Oct](https://truecalc.online/calculators/binary-to-hex-octal-rpn/): Switch an entire RPN calculation stack instantaneously between Binary (BIN), Octal (OCT), Decimal (DEC), and Hexadecimal (HEX).
+- [nCr & nPr](https://truecalc.online/calculators/combinations-permutations-ncr-npr/): Compute exact combinations nCr, permutations nPr, and factorials (n!) quickly for probability, poker odds, and combinatorics.
+- [ENG Notation](https://truecalc.online/calculators/engineering-notation-si-calculator/): Switch effortlessly between Standard, Fixed, Scientific, Grouped, and Engineering (ENG) notation where exponents snap to multiples of 3.
+- [log2 & Entropy](https://truecalc.online/calculators/logarithm-base-2-binary-entropy/): Compute binary logarithms (log₂), password entropy bits, tree depths, and powers of 2 quickly with an RPN scientific calculator.
+- [RPN Tutorial](https://truecalc.online/calculators/rpn-postfix-stack-tutorial/): Learn Reverse Polish Notation (RPN) in 2 minutes with an interactive X/Y/Z/T stack. Convert infix expressions to postfix and drop parentheses forever.
+- [Unix chmod Octal](https://truecalc.online/calculators/unix-permissions-octal-calculator/): Decode Linux/macOS chmod octal codes (0755, 0644, 0600, 4755) into exact rwxrwxrwx binary permission bits with an interactive RPN bit inspector.
+- [GiB to GB](https://truecalc.online/calculators/gib-to-gb-binary-data-converter/): Convert accurately between IEC binary units (KiB, MiB, GiB, TiB — powers of 1024) and SI decimal storage units (KB, MB, GB, TB — powers of 1000).
+
+
+---
+
+# Detailed Calculator Reference & Worked RPN Guides
+
+## HP 12C Online RPN Financial Calculator (https://truecalc.online/calculators/hp-12c-online/)
+Hub: Finance & Real Estate
+Summary: Free browser-based HP-12C style RPN financial calculator with TVM solver (N, I/YR, PV, PMT, FV), persistent X/Y/Z/T stack, undo tape, and mobile keypad.
+Formula: PV · (1 + i)^N + PMT · [((1 + i)^N − 1) / i] · (1 + i·t) + FV = 0
+
+Worked RPN Steps:
+1. 300000 -> Enter loan amount (PV inflow = positive)
+2. ⌥F → PMT -> Open Financial TVM Solver (30yr @ 6%, P/YR = 12)
+3. Solve PMT -> Computes −1,798.65 monthly P&I outflow
+4. →X -> Push monthly payment directly onto RPN stack
+
+FAQ:
+Q: Does this HP-12C online calculator use true Reverse Polish Notation?
+A: Yes. Values are pushed onto an interactive X/Y/Z/T stack with Enter, Swap (x↔y), Last X, Roll Up/Down, and 50-step Undo/Redo.
+
+Q: How do I switch between END (ordinary annuity) and BEG (annuity due)?
+A: Open the Financial TVM Solver (⌥F or Tools → Financial TVM Solver) and toggle END or BEG in the top bar before clicking Solve.
+
+Q: Is my financial calculation data uploaded to a server?
+A: No. All calculations, stack registers, and calculation tapes run locally in your browser and persist via localStorage.
+
+---
+
+## Mortgage Payment Calculator (TVM & RPN) (https://truecalc.online/calculators/mortgage-payment-tvm-rpn/)
+Hub: Finance & Real Estate
+Summary: Calculate exact monthly mortgage payments (P&I), total interest paid, and refinance savings using HP-12C RPN time-value-of-money math.
+Formula: PMT = P · [r(1 + r)^N] / [(1 + r)^N − 1],  where r = (I/YR) / 1200
+
+Worked RPN Steps:
+1. ⌥F -> Launch Financial TVM Solver
+2. 30yr Mortgage -> Load preset: N=360, I/YR=6, PV=300000, FV=0
+3. Solve PMT -> Monthly P&I = −1,798.65
+4. →X, 360, × -> Compute total payments (−647,514.57)
+
+FAQ:
+Q: Why is PMT displayed as a negative number?
+A: In HP-12C cash-flow sign convention, money you receive (the loan principal PV) is positive (+) and money you pay out (monthly PMT) is negative (−).
+
+Q: How do I find total interest paid over 30 years?
+A: Push PMT onto the stack (→X), enter 360, multiply (×) to get total paid, then add the positive loan principal to see cumulative interest.
+
+Q: Does this include property taxes, insurance, or HOA?
+A: The TVM solver computes pure principal and interest (P&I). Add monthly escrow amounts directly on the RPN stack for your full PITI payment.
+
+---
+
+## IRR & NPV Cash Flow Calculator (RPN) (https://truecalc.online/calculators/irr-npv-cashflow-calculator/)
+Hub: Finance & Real Estate
+Summary: Discount uneven cash flows to Net Present Value (NPV) on the RPN stack and preview our upcoming CF0/CFj/Nj IRR cash-flow register pack.
+Formula: NPV = CF₀ + Σ [CFₜ / (1 + r)^t],  IRR solves NPV(r*) = 0
+
+Worked RPN Steps:
+1. −100000 Enter -> Push initial outlay CF₀
+2. 32000 Enter 1.1 ÷ + -> Add Year-1 discounted cash flow
+3. 35000 Enter 1.1 Enter 2 y^x ÷ + -> Add Year-2 discounted cash flow
+4. Σ / Tape -> Inspect running NPV in the calculation tape (⌘L)
+
+FAQ:
+Q: How does RPN simplify DCF and NPV calculations?
+A: Every discounted cash flow is evaluated left-to-right and immediately summed into the running total on the stack, eliminating deeply nested brackets.
+
+Q: Can I save CF0/CFj cash-flow registers for multi-year IRR?
+A: Yes—click the Finance 12C Lab banner below to vote for native CF0/CFj/Nj registers and lock in 50% off early access when we ship it.
+
+Q: What NPV value indicates a project beats the hurdle rate?
+A: Any positive NPV (> 0) means the project returns more than the discount rate r; when NPV equals 0, r is the Internal Rate of Return (IRR).
+
+---
+
+## Loan Amortization & Remaining Balance Calculator (https://truecalc.online/calculators/loan-amortization-rpn/)
+Hub: Finance & Real Estate
+Summary: Calculate remaining loan balance, monthly interest vs principal split, and payoff acceleration with extra payments using RPN TVM math.
+Formula: Balanceₖ = PV·(1+r)^k − PMT·[((1+r)^k − 1) / r]
+
+Worked RPN Steps:
+1. 250000 Enter 0.005 × -> Month-1 interest portion ($1,250.00)
+2. ⌥F → N=60, Solve FV -> Remaining balance after 5 years
+3. PV − FV -> Total principal paid down during years 1–5
+4. Extra PMT → Solve N -> See months saved by paying extra monthly
+
+FAQ:
+Q: How do I compute the remaining balance after 5 years in TVM?
+A: Enter the original loan PV, rate I/YR, monthly PMT, and set N = 60 (5 years × 12). Click Solve on FV to get the exact remaining balance.
+
+Q: How much faster does an extra $200/month pay off a mortgage?
+A: Subtract $200 from your solved PMT (making it more negative) and click Solve on N. Divide the difference in months by 12 for years saved.
+
+Q: Why is early amortization mostly interest?
+A: Interest is charged on the full unpaid principal each month, so early payments have high interest and small principal reduction until the balance drops.
+
+---
+
+## Compound Interest & Future Value Calculator (https://truecalc.online/calculators/compound-interest-future-value/)
+Hub: Finance & Real Estate
+Summary: Compute compound interest, annual vs monthly compounding, and Rule of 72 doubling times quickly using an RPN scientific and TVM calculator.
+Formula: FV = PV · (1 + r / n)^(n · t)
+
+Worked RPN Steps:
+1. 10000 Enter -> Initial principal ($10,000)
+2. 1.07 Enter 20 y^x -> Compounding factor (3.8697)
+3. × -> Future Value = $38,696.84
+4. 10000 − -> Net compound interest earned ($28,696.84)
+
+FAQ:
+Q: How do I calculate continuous compounding?
+A: Use the formula FV = PV · e^(r·t): enter r × t, press e^x, then multiply by PV on the RPN stack.
+
+Q: What is the difference between monthly and annual compounding?
+A: At 8% nominal APR, annual compounding yields 8.00% APY, while monthly compounding (n = 12) yields 8.30% APY.
+
+Q: Can I include monthly deposits?
+A: Yes. Press ⌥F for the TVM Solver, put initial principal in PV (negative), monthly deposit in PMT (negative), and click Solve on FV.
+
+---
+
+## Cap Rate & DSCR Real Estate Calculator (https://truecalc.online/calculators/cap-rate-dscr-real-estate/)
+Hub: Finance & Real Estate
+Summary: Analyze rental and commercial real estate deals on the RPN stack: Cap Rate, Net Operating Income (NOI), DSCR, and Cash-on-Cash return.
+Formula: Cap Rate = (NOI / Price) × 100,   DSCR = NOI / Annual Debt Service
+
+Worked RPN Steps:
+1. 68000 Enter 1000000 ÷ -> Compute Cap Rate decimal (0.068)
+2. 100 × -> Cap Rate = 6.80%
+3. 68000 Enter 52000 ÷ -> Divide NOI by Annual Debt Service → DSCR = 1.31×
+4. ⌥F -> Model mortgage debt service for new financing terms
+
+FAQ:
+Q: What DSCR do commercial lenders typically require?
+A: Most conventional and agency multifamily lenders require a minimum DSCR of 1.20× to 1.25×, meaning NOI exceeds debt payments by 20–25%.
+
+Q: Does Cap Rate depend on mortgage financing?
+A: No. Cap Rate measures unlevered property yield based strictly on NOI and purchase price. Use Cash-on-Cash return to evaluate leverage.
+
+Q: How can I share a deal underwriting calculation with a partner?
+A: Open the Calculation Tape (⌘L) and click Share Link to copy a URL that loads your exact stack registers into their browser.
+
+---
+
+## Bond Price & Yield to Maturity (YTM) Calculator (https://truecalc.online/calculators/bond-yield-to-maturity-ytm/)
+Hub: Finance & Real Estate
+Summary: Solve bond price, coupon yield, and Yield to Maturity (YTM) for semi-annual corporate and Treasury bonds using the HP-12C TVM solver.
+Formula: Price = Σ [C / (1 + y/m)^t] + Par / (1 + y/m)^N
+
+Worked RPN Steps:
+1. ⌥F → P/YR = 2 -> Set semi-annual compounding for US bonds
+2. N = 20, PV = −950 -> 10-year bond trading at $950 discount
+3. PMT = 25, FV = 1000 -> 5% coupon ($50/yr ÷ 2) and $1,000 par value
+4. Solve I/YR -> Yield to Maturity (YTM) ≈ 5.66% annual
+
+FAQ:
+Q: Why set P/YR to 2 for bond YTM calculations?
+A: Most U.S. Treasury and corporate bonds pay coupons semi-annually, so setting P/YR = 2 expresses I/YR on a standard bond-equivalent yield (BEY) basis.
+
+Q: How do I calculate a zero-coupon bond yield?
+A: Set PMT = 0, enter the negative purchase price in PV, face value in FV, number of periods in N, and click Solve on I/YR.
+
+Q: Does the TVM solver match CFA exam HP-12C conventions?
+A: Yes. Outflows are negative and inflows positive, matching both HP-12C and TI BA II Plus TVM sign rules.
+
+---
+
+## Retirement Savings & Annuity Calculator (https://truecalc.online/calculators/retirement-savings-annuity-fv/)
+Hub: Finance & Real Estate
+Summary: Project 401(k), IRA, and retirement nest egg growth using HP-12C TVM math. Solve required monthly contributions or years to financial independence.
+Formula: FV = PV(1+r)^N + PMT · [((1+r)^N − 1) / r]
+
+Worked RPN Steps:
+1. ⌥F → Savings Goal -> Loads N=240, I/YR=7, PV=−10000, PMT=−500
+2. Solve FV -> Projected balance = $300,850.62
+3. Try FV = 1000000 -> Enter $1M target into FV
+4. Solve PMT -> Solves required monthly savings contribution
+
+FAQ:
+Q: How do I model an inflation-adjusted (real) return?
+A: Subtract expected inflation from your nominal return (for example, 7% nominal − 2.5% inflation ≈ 4.5% real return) so your FV stays in today’s dollars.
+
+Q: When should I use BEG instead of END mode?
+A: Use BEG (annuity due) if contributions are invested at the very start of each month or year; use END for end-of-month payroll deposits.
+
+Q: How do I estimate the 4% safe withdrawal rate?
+A: Push your solved FV to the stack (→X), multiply by 0.04 for annual retirement income, then divide by 12 for monthly income.
+
+---
+
+## APR to Effective Interest Rate (APY / EAR) (https://truecalc.online/calculators/apr-effective-interest-rate/)
+Hub: Finance & Real Estate
+Summary: Convert nominal APR into Effective Annual Rate (APY / EAR) for monthly, daily, or continuous compounding using exact RPN stack math.
+Formula: APY = (1 + APR / n)^n − 1
+
+Worked RPN Steps:
+1. 0.06 Enter 12 ÷ 1 + -> Periodic rate factor (1.005)
+2. 12 y^x -> Annual compounding multiplier (1.061678)
+3. 1 − 100 × -> Effective Annual Yield = 6.1678%
+4. Replace 12 with 365 -> Compare daily compounding (6.1831%)
+
+FAQ:
+Q: Why is APY always higher than APR for the same compounding rate?
+A: Because interest earned (or charged) in earlier months also earns (or accrues) interest during the remaining months of the year.
+
+Q: How do I compute continuous compounding APY?
+A: Enter the decimal APR (e.g. 0.06), press e^x, subtract 1, and multiply by 100. For 6%, the continuous APY is 6.1837%.
+
+Q: What if the loan compounds quarterly?
+A: Use n = 4 in the formula (1 + APR/4)^4 − 1.
+
+---
+
+## Auto / Car Loan Monthly Payment Calculator (https://truecalc.online/calculators/car-loan-monthly-payment-tvm/)
+Hub: Finance & Real Estate
+Summary: Calculate monthly car payments, total financing interest, and 48/60/72-month trade-offs on the spot with our HP-12C TVM RPN calculator.
+Formula: PMT = (Price − Down − Trade + Tax) · [r(1+r)^N / ((1+r)^N − 1)]
+
+Worked RPN Steps:
+1. 35000 Enter 5000 − -> Net financed amount ($30,000)
+2. ⌥F → N=60, I/YR=6.5 -> Set 5-year term at 6.5% APR (P/YR=12)
+3. PV=30000, FV=0 -> Enter net amount borrowed
+4. Solve PMT -> Monthly payment = −$586.98
+
+FAQ:
+Q: Should I choose a lower APR or a cash rebate?
+A: Run both scenarios in the TVM Solver: reduce PV by the rebate amount with the standard rate, and compare the monthly PMT and total cost against the lower promo APR.
+
+Q: How do I include sales tax in the loan?
+A: Multiply vehicle price by (1 + tax_rate) on the RPN stack before subtracting your down payment and trade-in value.
+
+Q: Can I save this preset offline on my phone?
+A: Yes. Add this page to your Home Screen as a PWA and run auto financing math directly at the dealership offline.
+
+---
+
+## Present Value (PV) & Discount Rate Calculator (https://truecalc.online/calculators/present-value-discount-rate/)
+Hub: Finance & Real Estate
+Summary: Discount future lump sums and annuity streams back to Present Value (PV) with step-by-step HP-12C RPN keystrokes.
+Formula: PV = FV / (1 + r)^N
+
+Worked RPN Steps:
+1. 50000 Enter -> Future Value target ($50,000)
+2. 1.06 Enter 10 y^x -> 10-year compounding factor (1.79085)
+3. ÷ -> Present Value = $27,919.74
+4. ⌥F → Solve PV -> Verify directly with TVM solver (N=10, P/YR=1, I/YR=6)
+
+FAQ:
+Q: Why is a dollar today worth more than a dollar next year?
+A: Because money received today can earn interest immediately, faces less inflation erosion, and carries lower counterparty risk.
+
+Q: How does discounting handle a stream of equal annual payments?
+A: Enter the annual payment in PMT, set FV = 0 and P/YR = 1 in the TVM Solver (⌥F), then click Solve on PV.
+
+Q: What discount rate should I use?
+A: Typically your opportunity cost of capital—such as a risk-free Treasury yield for safe cash flows or WACC / hurdle rate for business projects.
+
+---
+
+## Inflation & Purchasing Power Calculator (https://truecalc.online/calculators/inflation-purchasing-power-rpn/)
+Hub: Finance & Real Estate
+Summary: Measure how annual inflation erodes future purchasing power or calculate equivalent past/future salaries on the RPN stack.
+Formula: Real Value = Amount / (1 + π)^t,   Future Equivalent = Amount · (1 + π)^t
+
+Worked RPN Steps:
+1. 100000 Enter -> Starting value ($100,000 today)
+2. 1.03 Enter 20 y^x -> 20-year cumulative inflation factor (1.8061)
+3. ÷ -> Purchasing power in today’s dollars = $55,367.58
+4. Swap / × -> Multiply instead to find equivalent future dollars ($180,611)
+
+FAQ:
+Q: How do I compute the exact Fisher real interest rate?
+A: Instead of approximating (r − π), compute ((1 + r) ÷ (1 + π)) − 1 on the RPN stack for exact inflation-adjusted yield.
+
+Q: At 3% inflation, how long until prices double?
+A: Enter ln(2) ÷ ln(1.03) ≈ 23.45 years (close to the Rule of 72 estimate of 24 years).
+
+Q: Can I save inflation comparisons in the calculation tape?
+A: Yes. Every step is logged automatically—press ⌘L to review or share your tape link.
+
+---
+
+## dBm to Watts & Milliwatts (mW) Converter (https://truecalc.online/calculators/dbm-to-watts-converter/)
+Hub: Engineering & RF
+Summary: Convert RF power from dBm to milliwatts (mW) and watts (W) accurately with built-in unit converter, RPN stack, and standard RF lookup table.
+Formula: P(mW) = 10^(P(dBm) / 10),   P(W) = 10^((P(dBm) − 30) / 10)
+
+Worked RPN Steps:
+1. 30 Enter -> Input RF power in dBm
+2. ⌥U → dBm → mW -> Run built-in conversion → 1,000 mW
+3. 1000 ÷ -> Convert mW to Watts → 1.000 W
+4. Manual RPN -> Or enter 30 Enter 10 ÷ 10^x
+
+FAQ:
+Q: What does +3 dB mean in RF power?
+A: Adding 3 dB approximately doubles linear power (×1.995), while +10 dB multiplies power by exactly 10×.
+
+Q: What is −30 dBm in Watts?
+A: −30 dBm equals 0.001 mW, or 1 × 10⁻⁶ W (1 microwatt).
+
+Q: Does this converter support reverse Watts/mW to dBm?
+A: Yes. Open the Unit Converter (⌥U) and select mW → dBm or W → dBm to convert either direction.
+
+---
+
+## Watts & mW to dBm RF Power Converter (https://truecalc.online/calculators/watts-to-dbm-rf-power/)
+Hub: Engineering & RF
+Summary: Convert linear RF power from Watts (W) or milliwatts (mW) to logarithmic dBm using exact log10 RPN arithmetic and built-in unit conversions.
+Formula: P(dBm) = 10 · log₁₀(P(mW)) = 10 · log₁₀(P(W)) + 30
+
+Worked RPN Steps:
+1. 250 Enter -> Linear power in milliwatts (250 mW)
+2. log10 -> Base-10 log = 2.3979
+3. 10 × -> Result = 23.98 dBm
+4. ⌥U Shortcut -> Or pick mW → dBm inside Unit Converter
+
+FAQ:
+Q: Why can I not convert 0 Watts to dBm?
+A: Because log₁₀(0) is mathematically undefined (−∞ dBm). The engine safely preserves your stack and alerts you instead of returning NaN.
+
+Q: What is 100 mW in dBm?
+A: 10 · log₁₀(100) = 10 × 2 = 20.00 dBm.
+
+Q: Is dBm different from dBW?
+A: Yes. dBm is referenced to 1 milliwatt, while dBW is referenced to 1 watt: dBm = dBW + 30.
+
+---
+
+## Parallel Resistor Calculator (R1 || R2 || R3) (https://truecalc.online/calculators/parallel-resistor-impedance/)
+Hub: Engineering & RF
+Summary: Compute parallel resistance Req = 1/(1/R1 + 1/R2 + ...) effortlessly using RPN reciprocal (1/x) stack keys with zero parentheses.
+Formula: R_eq = 1 / (1/R₁ + 1/R₂ + … + 1/Rₙ)
+
+Worked RPN Steps:
+1. 10000 Enter 1/x -> Conductance of 10 kΩ (100 µS)
+2. 4700 Enter 1/x -> Conductance of 4.7 kΩ (212.8 µS)
+3. + -> Total conductance (312.8 µS)
+4. 1/x -> Equivalent resistance = 3.197 kΩ
+
+FAQ:
+Q: Why is RPN faster for parallel resistors?
+A: You never press open/close parentheses or write down intermediate values—just chain R 1/x + for each resistor, then press 1/x once at the end.
+
+Q: Does the same pattern work for series capacitors?
+A: Yes! Series capacitors follow 1/C_eq = 1/C₁ + 1/C₂, identical to parallel resistors.
+
+Q: Are complex parallel impedances (Z1 || Z2) supported?
+A: Vote for the EE & RF Lab pack below to prioritize native complex phasor arithmetic (a+bi / r∠θ) and 1-tap Z1 || Z2.
+
+---
+
+## Polar ↔ Rectangular Converter (AC Phasors) (https://truecalc.online/calculators/ac-phasor-polar-rectangular/)
+Hub: Engineering & RF
+Summary: Convert AC impedance phasors between rectangular (x, y) and polar (magnitude r, angle θ) forms instantaneously on the RPN stack.
+Formula: r = √(x² + y²),  θ = atan2(y, x)   |   x = r·cos θ,  y = r·sin θ
+
+Worked RPN Steps:
+1. 4 Enter 3 -> Push reactive (Y=4) then resistive (X=3) part
+2. →P (SHIFT+7 or ⌘K) -> Converts to polar: magnitude X=5, angle Y=53.13°
+3. →R (SHIFT+8 or ⌘K) -> Round-trips cleanly back to X=3, Y=4
+4. ANG -> Toggle Degrees, Radians, or Gradians anytime
+
+FAQ:
+Q: Which stack register holds the magnitude after →P?
+A: After TO_POLAR (→P), the magnitude r is in X (top of stack) and the phase angle θ is in Y, matching standard HP-42S/48 conventions.
+
+Q: Does →R work in Radians and Gradians too?
+A: Yes. Both →P and →R honor the active angle mode (DEG, RAD, or GRAD) shown in the LCD status strip.
+
+Q: How accurate is the round-trip conversion?
+A: The engine passes automated unit checks verifying |x − 3| < 1e−12 and |y − 4| < 1e−12 after →P followed by →R.
+
+---
+
+## PSI to Bar & kPa Pressure Converter (https://truecalc.online/calculators/psi-to-bar-kpa-pressure/)
+Hub: Engineering & RF
+Summary: Convert pressure units accurately between PSI, bar, kilopascals (kPa), atmospheres (atm), and mmHg with an interactive engineering RPN calculator.
+Formula: 1 psi = 0.0689475729 bar = 6.89475729 kPa
+
+Worked RPN Steps:
+1. 100 Enter -> Enter gauge pressure in PSI
+2. ⌥U → Pressure -> Open Unit Converter filtered to Pressure
+3. psi → bar -> Replaces X with 6.8948 bar (Undoable with ⌘Z)
+4. 100 × -> Multiply bar by 100 for kPa (689.4757 kPa)
+
+FAQ:
+Q: Is 1 bar equal to 1 atmosphere (atm)?
+A: Nearly, but not exactly: 1 bar = 100 kPa = 14.5038 psi, while 1 standard atmosphere = 101.325 kPa = 14.6959 psi.
+
+Q: Can I undo a unit conversion to compare two target units?
+A: Yes! Every conversion saves an undo snapshot. Press ⌘Z (or SHIFT+9 on mobile) to restore the original value immediately.
+
+Q: What other pressure units are built in?
+A: Open Unit Converter (⌥U) to inspect PSI, bar, kPa, Pa, atm, and related industrial conversions.
+
+---
+
+## PCB mil to mm Converter (Hardware & Layout) (https://truecalc.online/calculators/pcb-mil-to-mm-converter/)
+Hub: Engineering & RF
+Summary: Convert PCB trace widths, clearances, and drill sizes from mils (thou) to millimeters (mm) with exact 25.4 µm precision.
+Formula: 1 mil = 0.001 in = 0.0254 mm = 25.4 µm
+
+Worked RPN Steps:
+1. 6 Enter -> Standard 6-mil PCB trace width
+2. ⌥U → mil → mm -> Converts directly to 0.1524 mm
+3. 1000 mil → mm -> Verifies exact factor: 25.4000 mm
+4. 0.254 mm → mil -> Reverse-converts cleanly to 10.0000 mil
+
+FAQ:
+Q: Is 1 mil equal to 1 millimeter?
+A: No—this is a classic PCB mistake! 1 mil is one thousandth of an inch (0.0254 mm), which is ~39.37× smaller than 1 mm.
+
+Q: What is a standard 2.54 mm pin header pitch in mils?
+A: 2.54 mm ÷ 0.0254 = exactly 100 mils (0.100 in).
+
+Q: Is the mil-to-mm factor exact?
+A: Yes. By international yard definition, 1 inch = 25.4 mm exactly, so 1 mil = 0.0254 mm with zero approximation error.
+
+---
+
+## RPM to rad/s Angular Velocity Converter (https://truecalc.online/calculators/rpm-to-rad-per-sec/)
+Hub: Engineering & RF
+Summary: Convert motor speed from RPM to radians per second (rad/s) and compute mechanical power P = τ·ω instantly on the RPN stack.
+Formula: ω (rad/s) = RPM × (2π / 60) ≈ RPM × 0.104719755
+
+Worked RPN Steps:
+1. 1800 Enter -> Enter motor shaft speed in RPM
+2. 2 Enter π × 60 ÷ × -> Compute exact angular velocity (188.4956 rad/s)
+3. 5.3 × -> Multiply by torque (5.3 N·m) → 999 W (~1 kW)
+4. ⌥U Shortcut -> Use built-in Unit Converter for instant conversion
+
+FAQ:
+Q: How do I compute mechanical power from torque and RPM?
+A: Convert RPM to rad/s first, then multiply by torque in Newton-meters (N·m) to get power in Watts: P = τ × ω.
+
+Q: What is 3,000 RPM in rad/s?
+A: 3000 × (2π / 60) = 100π ≈ 314.1593 rad/s.
+
+Q: Does changing DEG/RAD affect RPM-to-rad/s conversion?
+A: No. Angular velocity conversion uses exact π constants regardless of your trigonometric angle mode.
+
+---
+
+## Celsius, Fahrenheit & Kelvin Converter (https://truecalc.online/calculators/celsius-fahrenheit-kelvin-rpn/)
+Hub: Engineering & RF
+Summary: Convert temperatures cleanly between Celsius (°C), Fahrenheit (°F), and Kelvin (K) with exact fractional math and built-in unit conversions.
+Formula: °F = °C × (9/5) + 32   |   K = °C + 273.15
+
+Worked RPN Steps:
+1. 100 Enter -> Input temperature in Celsius
+2. ⌥U → °C → °F -> Converts directly to 212.00 °F
+3. ⌥U → °F → °C -> Round-trips accurately back to 100.00 °C
+4. 273.15 + -> Shift Celsius to absolute Kelvin (373.15 K)
+
+FAQ:
+Q: At what temperature do Celsius and Fahrenheit read the same?
+A: −40 °C equals exactly −40 °F.
+
+Q: Why is there no degree symbol on Kelvin?
+A: Kelvin is an absolute thermodynamic SI base unit, so temperatures are written as 300 K rather than 300 °K.
+
+Q: How do I convert a temperature delta (Δ°C to Δ°F)?
+A: For differences rather than absolute readings, simply multiply Δ°C by 1.8 without adding 32.
+
+---
+
+## Joules to Electron-Volts (eV) Converter (https://truecalc.online/calculators/joules-to-electron-volts/)
+Hub: Engineering & RF
+Summary: Convert quantum and semiconductor energy between Joules (J) and electron-volts (eV) using exact CODATA elementary charge constants.
+Formula: 1 eV = 1.602176634 × 10⁻¹⁹ J (exact SI definition)
+
+Worked RPN Steps:
+1. 1.602176634E-19 -> Enter energy in Joules using E / EXP key
+2. ⌘K → q / e -> Insert exact elementary charge constant
+3. ÷ -> Converts directly to 1.0000 eV
+4. ENG Display -> View exponents aligned cleanly in multiples of 3
+
+FAQ:
+Q: Is the Joule-to-eV conversion factor exact?
+A: Yes. Since the 2019 SI redefinition, the elementary charge e = 1.602176634 × 10⁻¹⁹ C is fixed as an exact value.
+
+Q: How do I compute photon wavelength from eV?
+A: Use λ(nm) ≈ 1239.84 ÷ E(eV), or combine built-in CODATA constants h and c from the ⌘K Command Palette.
+
+Q: What is Engineering (ENG) display mode?
+A: ENG mode formats numbers like 160.22E−21 where the exponent is always a multiple of 3, matching SI prefixes (m, µ, n, p, f, a, z).
+
+---
+
+## Torque Converter (N·m ↔ ft-lbs ↔ in-lbs) (https://truecalc.online/calculators/torque-newton-meters-ft-lbs/)
+Hub: Engineering & RF
+Summary: Convert mechanical torque between Newton-meters (N·m), foot-pounds (ft-lbs), and inch-pounds (in-lbs) using exact engineering factors.
+Formula: 1 N·m = 0.737562149 ft-lb   |   1 ft-lb = 1.355817948 N·m
+
+Worked RPN Steps:
+1. 100 Enter -> Enter torque specification in N·m
+2. ⌥U → Torque -> Select N·m → ft-lb conversion
+3. Result -> Stack X updates to 73.756 ft-lbs
+4. 12 × -> Convert ft-lbs to in-lbs (885.075 in-lbs)
+
+FAQ:
+Q: What is the difference between in-lb and ft-lb?
+A: One foot-pound equals exactly 12 inch-pounds. Never torque an aluminum bolt rated in in-lb with a wrench set to ft-lb!
+
+Q: Why are Joules and N·m dimensionally similar?
+A: Both equal kg·m²/s², though energy (J) is a scalar dot product while torque (N·m) is a vector cross product.
+
+Q: Does this work offline in a garage or workshop?
+A: Yes. Install the PWA once and convert torque specs anywhere with zero cell signal.
+
+---
+
+## Horsepower (hp) to Kilowatts (kW) Converter (https://truecalc.online/calculators/horsepower-to-kilowatts/)
+Hub: Engineering & RF
+Summary: Convert mechanical horsepower (hp) to kilowatts (kW) and Watts accurately for motors, EVs, generators, and HVAC sizing.
+Formula: 1 mechanical hp = 0.745699872 kW   |   1 kW = 1.34102209 hp
+
+Worked RPN Steps:
+1. 200 Enter -> Enter motor or engine rating in hp
+2. ⌥U → hp → kW -> Converts cleanly to 149.140 kW
+3. ÷ Efficiency -> Divide by 0.90 motor efficiency for input power
+4. Manual RPN -> Or multiply hp directly by 0.7457
+
+FAQ:
+Q: Is mechanical horsepower different from metric PS (horsepower)?
+A: Yes. Mechanical (imperial) hp is 745.7 W, while metric PS/CV used in Europe is 735.5 W.
+
+Q: How do I compute motor current from kW?
+A: For a single-phase AC motor, divide Watts by (Voltage × Power Factor). For three-phase, divide by (√3 × V_LL × PF).
+
+Q: Can I save common power calculations?
+A: Yes. Use the Calculation Tape (⌘L) to copy or generate a shareable link with your exact stack.
+
+---
+
+## CODATA Physical Constants RPN Calculator (https://truecalc.online/calculators/scientific-constants-codata-rpn/)
+Hub: Engineering & RF
+Summary: Insert exact 2019 SI / CODATA physical constants—speed of light c, Planck h, Boltzmann k, Avogadro, electron mass—straight onto the RPN stack.
+Formula: c = 299,792,458 m/s  |  h = 6.62607015×10⁻³⁴ J·s  |  k_B = 1.380649×10⁻²³ J/K
+
+Worked RPN Steps:
+1. ⌘K (or ƒx) -> Open Command & Physical Constants Palette
+2. Search "Planck" -> Filter constants by name or symbol
+3. Enter -> Push exact value onto X register
+4. ENG Display -> Inspect exponent cleanly in multiples of 3
+
+FAQ:
+Q: Are these constants up to date with the 2019 SI redefinition?
+A: Yes. c, h, e, k_B, and N_A use their exact SI 2019 defined values with no rounding shortcuts.
+
+Q: Can I combine constants directly on the stack?
+A: Yes. For example, push h, push c, multiply, then divide by wavelength λ in meters to get photon energy in Joules.
+
+Q: Can I access constants on mobile?
+A: Yes. Tap SHIFT + ± (CNST) or open the ••• quick menu to search all commands and constants.
+
+---
+
+## True 64-Bit Hex & Bitwise Calculator (https://truecalc.online/calculators/64-bit-hex-bitwise-calculator/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Exact 64-bit HEX, BIN, OCT, and DEC programmer calculator powered by BigInt—zero IEEE-754 53-bit truncation. Toggle individual bits 0–63.
+Formula: U64: [0, 2⁶⁴ − 1]  =  [0, 18,446,744,073,709,551,615]
+
+Worked RPN Steps:
+1. HEX Mode (F6) -> Enter DEADBEEFCAFEBABE with zero rounding loss
+2. Bit Inspector -> Click Tools → 64-Bit Inspector (or LCD pill U64)
+3. Toggle Bit 0 -> Flip bit 0 to verify exact 0xDEADBEEFCAFEBABF
+4. AND / OR / XOR -> Run bitwise masks directly on the RPN stack
+
+FAQ:
+Q: Why do standard JavaScript calculators break above 53 bits?
+A: JavaScript Numbers are IEEE-754 double-precision floats, which only have 53 bits of significand precision. Our engine stores large integers as exact BigInts end-to-end.
+
+Q: Can I type ADD or E as hex values without triggering operations?
+A: Yes! In HEX mode, typing E enters 0xE and typing ADD enters 0xADD. Use keypad buttons or /cmd commands for operations.
+
+Q: Does Undo/Redo preserve 64-bit BigInt values?
+A: Yes. BigInt values serialize losslessly with an internal __bi: prefix across Undo/Redo, localStorage, and shareable links.
+
+---
+
+## Two's Complement Binary & Hex Converter (https://truecalc.online/calculators/twos-complement-binary-converter/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Convert between signed decimal and two's complement HEX/BIN across 8-, 16-, 32-, and 64-bit registers with interactive bit toggling.
+Formula: −x ≡ (~x + 1) mod 2ʷ   (flip all bits, add 1)
+
+Worked RPN Steps:
+1. Tools → 64-Bit Inspector -> Open the interactive bit toggle grid
+2. Select 8 / 16 / 32 / 64 -> Choose exact register width
+3. Toggle Signed (2’s) -> Switch between Unsigned and 2’s complement
+4. Click NOT / Apply -> Invert bits and push result to X register
+
+FAQ:
+Q: How is −1 represented in 64-bit two’s complement?
+A: All 64 bits are set to 1: 0xFFFFFFFFFFFFFFFF in HEX.
+
+Q: What is INT64_MIN in hex and decimal?
+A: 0x8000000000000000 in HEX, which equals exactly −9,223,372,036,854,775,808 in signed 64-bit decimal.
+
+Q: Does NOT change meaning between signed and unsigned mode?
+A: The bit pattern flips identically (~x), while the decimal interpretation changes based on whether the MSB has negative weight (−2ʷ⁻¹).
+
+---
+
+## IEEE-754 Float to Hex & Bitfield Inspector (https://truecalc.online/calculators/ieee-754-float-to-hex/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Inspect 32-bit single and 64-bit double IEEE-754 hex patterns, exponents, and mantissa bitfields alongside an exact 64-bit RPN bit inspector.
+Formula: Value = (−1)^S × (1.M) × 2^(E − bias)   (bias: 127 float32, 1023 float64)
+
+Worked RPN Steps:
+1. HEX Mode (F6) -> Load raw hex word like 0x3F800000
+2. Bit Inspector -> View bit 31 (sign), bits 30–23 (exp), bits 22–0 (frac)
+3. SHL / SHR + AND -> Extract exponent field with bitmask 0xFF
+4. Apply to X -> Return masked field directly to the RPN stack
+
+FAQ:
+Q: Why can IEEE-754 float64 not store 0xFFFFFFFFFFFFFFFF exactly?
+A: A double has 53 bits of significand precision, so integers above 9,007,199,254,740,991 lose their lowest bits—which is why our programmer engine switches to BigInt.
+
+Q: What exponent bias does float32 use?
+A: float32 uses bias 127 (so exponent 127 means 2⁰). float64 uses bias 1023.
+
+Q: How do I recognize a quiet NaN in hex?
+A: When all exponent bits are 1 (0xFF for float32) and the mantissa is non-zero, IEEE-754 interprets the value as NaN.
+
+---
+
+## Bitmask & Shift Register Inspector (https://truecalc.online/calculators/bitmask-shift-register-inspector/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Design STM32/ESP32/ARM register bitmasks visually by clicking bits 0–63, shifting left/right (SHL/SHR), and reading exact HEX/OCT/BIN/DEC.
+Formula: Set bit b: x | (1 << b)   |   Clear bit b: x & ~(1 << b)   |   Toggle: x ^ (1 << b)
+
+Worked RPN Steps:
+1. Open Bit Inspector -> Click Tools → 64-Bit Inspector or LCD pill U32
+2. Toggle Bits -> Click individual bit cells organized in 4-bit nibbles
+3. Check All Bases -> Read DEC, HEX, OCT, and BIN simultaneously
+4. Apply to X -> Push mask onto stack for AND/OR/XOR/SHL/SHR
+
+FAQ:
+Q: Are bit shifts exact in 64-bit mode?
+A: Yes. SHL and SHR operate on BigInt masked to the active word size (8, 16, 32, or 64 bits).
+
+Q: Can I zero or invert the entire register with one click?
+A: Yes. Click Zero or NOT in the Bit Inspector footer, then Apply to X to push the updated mask.
+
+Q: Does it work cleanly on mobile screens?
+A: Yes. Switch to HEX mode on mobile and tap the U32/U64 pill in the LCD status strip to launch the scrollable nibble grid.
+
+---
+
+## 64-Bit Hex to Decimal Converter (https://truecalc.online/calculators/hex-to-decimal-64-bit/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Convert hexadecimal strings up to 16 hex digits (64 bits) to exact decimal integers with zero floating-point rounding errors.
+Formula: Decimal = Σ dᵢ × 16ⁱ   (exact up to 0xFFFFFFFFFFFFFFFF)
+
+Worked RPN Steps:
+1. HEX Mode (F6) -> Type or paste up to 16 hex digits (e.g. FFFFFFFFFFFFFFFF)
+2. Enter -> Push exact BigInt onto the RPN stack
+3. DEC Mode (F5) -> Instantly see 18446744073709551615 with zero rounding
+4. Copy X (⌘C) -> Copy exact decimal value to clipboard
+
+FAQ:
+Q: Can I paste values with a 0x prefix?
+A: Type plain hex digits (e.g. DEADBEEF) or paste cleanly—switching between HEX, DEC, BIN, and OCT reformats the entire stack instantly.
+
+Q: Does it preserve exact precision for 19-digit Snowflake IDs?
+A: Yes! Snowflake and uint64 IDs stay exact as BigInts without losing the bottom digits.
+
+Q: Can I do arithmetic in HEX and view results in DEC?
+A: Yes. Add, subtract, multiply, or bit-mask in HEX, then click DEC (F5) to read the exact base-10 result.
+
+---
+
+## Binary, Hexadecimal & Octal Converter (https://truecalc.online/calculators/binary-to-hex-octal-rpn/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Switch an entire RPN calculation stack instantaneously between Binary (BIN), Octal (OCT), Decimal (DEC), and Hexadecimal (HEX).
+Formula: 1 hex digit = 4 binary bits   |   1 octal digit = 3 binary bits
+
+Worked RPN Steps:
+1. F7 (BIN Mode) -> Enter binary digits 0 and 1 (strict radix validation)
+2. F6 (HEX Mode) -> Instantly reformat entire stack to hexadecimal
+3. F8 (OCT Mode) -> View octal representation (e.g. 145376)
+4. F5 (DEC Mode) -> View base-10 integer (51966)
+
+FAQ:
+Q: Does the input validate invalid digits for each base?
+A: Yes. Entering "2" in BIN mode or "8" in OCT mode is safely rejected so you never compute silent nonsense.
+
+Q: Can I use this on mobile?
+A: Yes. Tap the DEC/HEX/BIN/OCT pill on the LCD strip (or SHIFT+ANG) to cycle bases and swap Row 2 to dedicated A–F hex keys.
+
+Q: How many bits does the converter support?
+A: Up to full 64-bit unsigned and signed integers via native BigInt.
+
+---
+
+## Combinations (nCr) & Permutations (nPr) Calculator (https://truecalc.online/calculators/combinations-permutations-ncr-npr/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Compute exact combinations nCr, permutations nPr, and factorials (n!) quickly for probability, poker odds, and combinatorics.
+Formula: nCr = n! / (r! · (n − r)!)   |   nPr = n! / (n − r)!
+
+Worked RPN Steps:
+1. 52 Enter -> Push total set size n = 52
+2. 5 -> Push sample size r = 5
+3. nCr (SHIFT+5 or ⌘K) -> Computes 2,598,960 unique 5-card poker hands
+4. nPr (SHIFT+6 or ⌘K) -> Use nPr when order matters (311,875,200)
+
+FAQ:
+Q: When should I use nCr vs nPr?
+A: Use nCr (combinations) when selection order does not matter (e.g., poker hands or committees). Use nPr (permutations) when order matters (e.g., race podiums or PIN codes).
+
+Q: What if r > n?
+A: The engine safely validates domain constraints and preserves your stack with an error toast rather than returning garbage.
+
+Q: Can I format large outputs with thousands commas?
+A: Yes. Switch Display to Grouped (1,000) to read multi-million combinatorics results cleanly.
+
+---
+
+## Engineering Notation (ENG) Calculator (https://truecalc.online/calculators/engineering-notation-si-calculator/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Switch effortlessly between Standard, Fixed, Scientific, Grouped, and Engineering (ENG) notation where exponents snap to multiples of 3.
+Formula: x = m × 10^(3k),   where 1 ≤ |m| < 1000
+
+Worked RPN Steps:
+1. Display → Engineering -> Or tap FMT on mobile until LCD badge reads ENG
+2. Enter 0.00047 -> Automatically displays as 470.000E−6 (470 µ)
+3. Enter 12345 -> Displays as 12.345E+3 (12.345 k)
+4. Decimal Places -> Adjust precision 0–15 digits via Display menu
+
+FAQ:
+Q: How does ENG differ from SCI (scientific) notation?
+A: Scientific notation always puts 1 digit before the decimal (1.23E+4), while Engineering notation snaps exponents to multiples of 3 (12.3E+3) to match SI prefixes.
+
+Q: Can I combine ENG mode with RPN unit conversions?
+A: Yes. Convert dBm to mW or Joules to eV while in ENG mode for instant SI-aligned readouts.
+
+Q: Does changing display format alter internal precision?
+A: No. Display formatting only changes how registers are shown; internal stack precision stays full double-precision float or exact BigInt.
+
+---
+
+## Base-2 Logarithm (log₂) & Entropy Calculator (https://truecalc.online/calculators/logarithm-base-2-binary-entropy/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Compute binary logarithms (log₂), password entropy bits, tree depths, and powers of 2 quickly with an RPN scientific calculator.
+Formula: log₂(x) = ln(x) / ln(2)   |   Entropy (bits) = L · log₂(Alphabet Size)
+
+Worked RPN Steps:
+1. 1024 Enter -> Enter state space or addressable count
+2. log₂ -> Result = 10.0000 bits
+3. 26 Enter log₂ 8 × -> Entropy of 8 lowercase letters ≈ 37.60 bits
+4. 2ˣ -> Invert bits back to exact state count
+
+FAQ:
+Q: How do I estimate binary search worst-case comparisons?
+A: Enter array length N and press log₂—round up (ceiling) to get the maximum number of comparisons.
+
+Q: Where is the log₂ key on mobile?
+A: Long-press the × key (or press SHIFT then ×) to execute log₂ immediately.
+
+Q: How do I compute log in an arbitrary base b?
+A: Enter value x, press ln, enter base b, press ln, then press ÷ (change-of-base identity).
+
+---
+
+## Reverse Polish Notation (RPN) Interactive Tutorial (https://truecalc.online/calculators/rpn-postfix-stack-tutorial/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Learn Reverse Polish Notation (RPN) in 2 minutes with an interactive X/Y/Z/T stack. Convert infix expressions to postfix and drop parentheses forever.
+Formula: (3 + 4) × (5 − 2)   →   RPN:  3  Enter  4  +  5  Enter  2  −  ×  =  21
+
+Worked RPN Steps:
+1. 3 Enter 4 + -> Stack X holds 7 (no parentheses needed!)
+2. 5 Enter 2 − -> Stack now holds Y=7, X=3
+3. × -> Multiplies Y × X → 21
+4. ⌘Z (Undo) -> Rewind up to 50 stack steps effortlessly
+
+FAQ:
+Q: Why do engineers and analysts still love RPN?
+A: You see every intermediate sub-result immediately on the stack, catch typos before finishing an equation, and use ~30% fewer keystrokes with zero parentheses.
+
+Q: What does Swap (x↔y) do?
+A: Swap exchanges the bottom two registers (X and Y), handy before non-commutative ops like subtraction (−), division (÷), or yˣ.
+
+Q: What does Last X recall?
+A: Last X pushes back the previous X operand from your last math operation, letting you fix mistakes or reuse constants quickly.
+
+---
+
+## Unix chmod Permissions & Octal Calculator (https://truecalc.online/calculators/unix-permissions-octal-calculator/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Decode Linux/macOS chmod octal codes (0755, 0644, 0600, 4755) into exact rwxrwxrwx binary permission bits with an interactive RPN bit inspector.
+Formula: r = 4 (100),   w = 2 (010),   x = 1 (001)   →   rwx = 7 (111)
+
+Worked RPN Steps:
+1. F8 (OCT Mode) -> Enter octal mode such as 755 or 644
+2. F7 (BIN Mode) -> Read owner/group/other triplets (111 101 101)
+3. Bit Inspector -> Toggle bits 0–11 visually (including sticky/setuid)
+4. OR Masking -> Combine modes with bitwise OR/AND directly on stack
+
+FAQ:
+Q: What do the digits 4, 2, 1 represent in chmod?
+A: 4 = read (r), 2 = write (w), and 1 = execute (x). Adding them gives each user class digit (0–7).
+
+Q: What does the 4 in chmod 4755 mean?
+A: It sets the setuid bit (bit 11, octal 4000). Bit 10 (2000) is setgid and bit 9 (1000) is the sticky bit (used on /tmp).
+
+Q: How do I apply a umask like 022 mathematically?
+A: Compute default_mode & (~umask) on the RPN stack in OCT mode (e.g. 666 AND NOT 022 = 644).
+
+---
+
+## GiB to GB & MiB to MB Storage Converter (https://truecalc.online/calculators/gib-to-gb-binary-data-converter/)
+Hub: 64-Bit Programmer, CS & Math
+Summary: Convert accurately between IEC binary units (KiB, MiB, GiB, TiB — powers of 1024) and SI decimal storage units (KB, MB, GB, TB — powers of 1000).
+Formula: 1 GiB = 1024³ B = 1.073741824 GB   |   1 TB = 1000⁴ / 1024⁴ = 0.90949 TiB
+
+Worked RPN Steps:
+1. 1000 Enter -> Enter drive label capacity in GB (1000 GB = 1 TB)
+2. 1000 Enter 3 y^x × -> Convert to exact bytes (10¹² B)
+3. 1024 Enter 3 y^x ÷ -> Convert bytes to GiB = 931.3226 GiB
+4. ⌥U Shortcut -> Use Unit Converter for fast GiB/GB & MB/MiB swaps
+
+FAQ:
+Q: Why does my 1 TB drive only show 931 GB in Windows?
+A: Drive manufacturers sell in base-1000 decimal terabytes (10¹² bytes), while Windows reports base-1024 gibibytes (GiB) labeled as "GB".
+
+Q: Is the gap bigger for TB than GB?
+A: Yes. MiB vs MB differs by ~4.9%, GiB vs GB by ~7.4%, and TiB vs TB by ~10.0%.
+
+Q: What about cloud RAM and Kubernetes limits?
+A: In Kubernetes, "1Gi" means 1,073,741,824 bytes (1024³) while "1G" means 1,000,000,000 bytes (1000³).

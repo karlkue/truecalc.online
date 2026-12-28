@@ -1,0 +1,58 @@
+# TrueCalc
+
+> Precision Reverse Polish Notation (RPN) scientific, HP-12C financial TVM, engineering unit converter, and exact 64-bit BigInt programmer calculator. Runs locally in the browser and installs offline as a PWA.
+
+## Core Resources
+- [Main RPN Calculator](https://truecalc.online/): Interactive desktop & mobile RPN instrument with Unlimited / classic XYZT stack modes, 50-step Undo/Redo, R0-R9 registers, shareable #s= links, and PNG calculation cards.
+- [All 36 Interactive Calculators](https://truecalc.online/calculators/): Categorized hub across Finance, Engineering/RF, and 64-Bit Dev/CS.
+- [Embed Free Calculator Widget](https://truecalc.online/embed/): Responsive iframe generator for blogs, courses, and documentation.
+- [Press & Launch Media Kit](https://truecalc.online/press/): Official copy, 1200x630 banner, desktop/mobile screenshots, and square icons.
+
+## Pricing & Policies
+- Free Core Edition ($0.00): Ad-supported web edition with core scientific RPN, 50-step Undo, tape sharing, and 5 free trial uses each of Unit Converter, TVM Solver, and 64-Bit Inspector.
+- TrueCalc Pro Lifetime Unlock ($1.99 Launch Special - $3.99 Standard USD, one-time): 100% ad-free + unlimited Pro solvers on up to 5 personal browsers/devices. Backed by a 14-day refund policy.
+- [Terms of Service](https://truecalc.online/terms/) | [Privacy Policy](https://truecalc.online/privacy/) | [Refund Policy](https://truecalc.online/refunds/) | Contact: support@truecalc.online
+
+## Calculator Directory
+
+### Finance & Real Estate
+- [HP 12C Online](https://truecalc.online/calculators/hp-12c-online/): Free browser-based HP-12C style RPN financial calculator with TVM solver (N, I/YR, PV, PMT, FV), persistent X/Y/Z/T stack, undo tape, and mobile keypad.
+- [Mortgage TVM](https://truecalc.online/calculators/mortgage-payment-tvm-rpn/): Calculate exact monthly mortgage payments (P&I), total interest paid, and refinance savings using HP-12C RPN time-value-of-money math.
+- [IRR & NPV](https://truecalc.online/calculators/irr-npv-cashflow-calculator/): Discount uneven cash flows to Net Present Value (NPV) on the RPN stack and preview our upcoming CF0/CFj/Nj IRR cash-flow register pack.
+- [Loan Amortization](https://truecalc.online/calculators/loan-amortization-rpn/): Calculate remaining loan balance, monthly interest vs principal split, and payoff acceleration with extra payments using RPN TVM math.
+- [Compound Interest](https://truecalc.online/calculators/compound-interest-future-value/): Compute compound interest, annual vs monthly compounding, and Rule of 72 doubling times quickly using an RPN scientific and TVM calculator.
+- [Cap Rate & DSCR](https://truecalc.online/calculators/cap-rate-dscr-real-estate/): Analyze rental and commercial real estate deals on the RPN stack: Cap Rate, Net Operating Income (NOI), DSCR, and Cash-on-Cash return.
+- [Bond YTM](https://truecalc.online/calculators/bond-yield-to-maturity-ytm/): Solve bond price, coupon yield, and Yield to Maturity (YTM) for semi-annual corporate and Treasury bonds using the HP-12C TVM solver.
+- [Retirement FV](https://truecalc.online/calculators/retirement-savings-annuity-fv/): Project 401(k), IRA, and retirement nest egg growth using HP-12C TVM math. Solve required monthly contributions or years to financial independence.
+- [APR to APY](https://truecalc.online/calculators/apr-effective-interest-rate/): Convert nominal APR into Effective Annual Rate (APY / EAR) for monthly, daily, or continuous compounding using exact RPN stack math.
+- [Car Loan TVM](https://truecalc.online/calculators/car-loan-monthly-payment-tvm/): Calculate monthly car payments, total financing interest, and 48/60/72-month trade-offs on the spot with our HP-12C TVM RPN calculator.
+- [Present Value](https://truecalc.online/calculators/present-value-discount-rate/): Discount future lump sums and annuity streams back to Present Value (PV) with step-by-step HP-12C RPN keystrokes.
+- [Inflation Power](https://truecalc.online/calculators/inflation-purchasing-power-rpn/): Measure how annual inflation erodes future purchasing power or calculate equivalent past/future salaries on the RPN stack.
+
+### Engineering & RF
+- [dBm to Watts](https://truecalc.online/calculators/dbm-to-watts-converter/): Convert RF power from dBm to milliwatts (mW) and watts (W) accurately with built-in unit converter, RPN stack, and standard RF lookup table.
+- [Watts to dBm](https://truecalc.online/calculators/watts-to-dbm-rf-power/): Convert linear RF power from Watts (W) or milliwatts (mW) to logarithmic dBm using exact log10 RPN arithmetic and built-in unit conversions.
+- [Parallel Resistors](https://truecalc.online/calculators/parallel-resistor-impedance/): Compute parallel resistance Req = 1/(1/R1 + 1/R2 + ...) effortlessly using RPN reciprocal (1/x) stack keys with zero parentheses.
+- [Polar ↔ Rect](https://truecalc.online/calculators/ac-phasor-polar-rectangular/): Convert AC impedance phasors between rectangular (x, y) and polar (magnitude r, angle θ) forms instantaneously on the RPN stack.
+- [PSI to Bar / kPa](https://truecalc.online/calculators/psi-to-bar-kpa-pressure/): Convert pressure units accurately between PSI, bar, kilopascals (kPa), atmospheres (atm), and mmHg with an interactive engineering RPN calculator.
+- [PCB mil to mm](https://truecalc.online/calculators/pcb-mil-to-mm-converter/): Convert PCB trace widths, clearances, and drill sizes from mils (thou) to millimeters (mm) with exact 25.4 µm precision.
+- [RPM to rad/s](https://truecalc.online/calculators/rpm-to-rad-per-sec/): Convert motor speed from RPM to radians per second (rad/s) and compute mechanical power P = τ·ω instantly on the RPN stack.
+- [°C / °F / K](https://truecalc.online/calculators/celsius-fahrenheit-kelvin-rpn/): Convert temperatures cleanly between Celsius (°C), Fahrenheit (°F), and Kelvin (K) with exact fractional math and built-in unit conversions.
+- [Joules to eV](https://truecalc.online/calculators/joules-to-electron-volts/): Convert quantum and semiconductor energy between Joules (J) and electron-volts (eV) using exact CODATA elementary charge constants.
+- [N·m to ft-lbs](https://truecalc.online/calculators/torque-newton-meters-ft-lbs/): Convert mechanical torque between Newton-meters (N·m), foot-pounds (ft-lbs), and inch-pounds (in-lbs) using exact engineering factors.
+- [hp to kW](https://truecalc.online/calculators/horsepower-to-kilowatts/): Convert mechanical horsepower (hp) to kilowatts (kW) and Watts accurately for motors, EVs, generators, and HVAC sizing.
+- [CODATA Constants](https://truecalc.online/calculators/scientific-constants-codata-rpn/): Insert exact 2019 SI / CODATA physical constants—speed of light c, Planck h, Boltzmann k, Avogadro, electron mass—straight onto the RPN stack.
+
+### 64-Bit Programmer, CS & Math
+- [64-Bit Hex](https://truecalc.online/calculators/64-bit-hex-bitwise-calculator/): Exact 64-bit HEX, BIN, OCT, and DEC programmer calculator powered by BigInt—zero IEEE-754 53-bit truncation. Toggle individual bits 0–63.
+- [2's Complement](https://truecalc.online/calculators/twos-complement-binary-converter/): Convert between signed decimal and two's complement HEX/BIN across 8-, 16-, 32-, and 64-bit registers with interactive bit toggling.
+- [IEEE 754 Float](https://truecalc.online/calculators/ieee-754-float-to-hex/): Inspect 32-bit single and 64-bit double IEEE-754 hex patterns, exponents, and mantissa bitfields alongside an exact 64-bit RPN bit inspector.
+- [Bitmask & Shift](https://truecalc.online/calculators/bitmask-shift-register-inspector/): Design STM32/ESP32/ARM register bitmasks visually by clicking bits 0–63, shifting left/right (SHL/SHR), and reading exact HEX/OCT/BIN/DEC.
+- [Hex to Decimal](https://truecalc.online/calculators/hex-to-decimal-64-bit/): Convert hexadecimal strings up to 16 hex digits (64 bits) to exact decimal integers with zero floating-point rounding errors.
+- [Bin ↔ Hex ↔ Oct](https://truecalc.online/calculators/binary-to-hex-octal-rpn/): Switch an entire RPN calculation stack instantaneously between Binary (BIN), Octal (OCT), Decimal (DEC), and Hexadecimal (HEX).
+- [nCr & nPr](https://truecalc.online/calculators/combinations-permutations-ncr-npr/): Compute exact combinations nCr, permutations nPr, and factorials (n!) quickly for probability, poker odds, and combinatorics.
+- [ENG Notation](https://truecalc.online/calculators/engineering-notation-si-calculator/): Switch effortlessly between Standard, Fixed, Scientific, Grouped, and Engineering (ENG) notation where exponents snap to multiples of 3.
+- [log2 & Entropy](https://truecalc.online/calculators/logarithm-base-2-binary-entropy/): Compute binary logarithms (log₂), password entropy bits, tree depths, and powers of 2 quickly with an RPN scientific calculator.
+- [RPN Tutorial](https://truecalc.online/calculators/rpn-postfix-stack-tutorial/): Learn Reverse Polish Notation (RPN) in 2 minutes with an interactive X/Y/Z/T stack. Convert infix expressions to postfix and drop parentheses forever.
+- [Unix chmod Octal](https://truecalc.online/calculators/unix-permissions-octal-calculator/): Decode Linux/macOS chmod octal codes (0755, 0644, 0600, 4755) into exact rwxrwxrwx binary permission bits with an interactive RPN bit inspector.
+- [GiB to GB](https://truecalc.online/calculators/gib-to-gb-binary-data-converter/): Convert accurately between IEC binary units (KiB, MiB, GiB, TiB — powers of 1024) and SI decimal storage units (KB, MB, GB, TB — powers of 1000).
